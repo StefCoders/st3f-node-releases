@@ -1,11 +1,11 @@
 {
   "allowlist_sha256": "9e578a58b022f9d33c1d64dbb1dfdedde852c8a64994ed017ec999dd57b3bdcb",
-  "bundle_sha256": "4ed24267ef139be563abd2c14766b90096e0c0114cc7516cc24feea7979e7f5d",
+  "bundle_sha256": "cfd33d25ae2e08cbb490911d2a3dcdde3e2fce1d70a338e9d104d8e0a9dcb7c1",
   "channel": "stable",
-  "manifest_sha256": "31c2926ad8a0fa470d247eb4aa0bfbf31679222fa65aeca84b14e53da601c4cc",
-  "published_at": "2026-12-06T17:13:57Z",
+  "manifest_sha256": "8c622359ccde7ee5f8e92ac7a4a163d1188c755cc3894bb9eefc15d91b8579b1",
+  "published_at": "2026-12-06T17:44:33Z",
   "schema": 1,
-  "tag": "v1.1.3",
-  "tarball_sha256": "5202a3b0d67db027e273525dec4398b8ed6475c577cccba93e6271df38a04a08",
-  "version": "1.1.3"
+  "tag": "v1.1.4",
+  "tarball_sha256": "06abc0b738f0623e2df7e9ed8d560ec7772b2509d2e16a4cbc2d439f127a6cd1",
+  "version": "1.1.4"
 }

@@ -1,0 +1,11 @@
+{
+  "allowlist_sha256": "d9140c159b2107d4d13384c1e22ecb9e12a30bc72f57e78922e9a2e7880c788a",
+  "bundle_sha256": "2a7ba7624ae5bb90d22270d10b7861c670365bca7f414fc5824ad7f90afa6cc9",
+  "channel": "stable",
+  "manifest_sha256": "bf7052c2d2899f3a20200e59af73a6b9615370206dec532847bd1ca6960d58a9",
+  "published_at": "2026-12-06T15:41:18Z",
+  "schema": 1,
+  "tag": "v1.1.0",
+  "tarball_sha256": "caba3ee98f9251883bb05ad85da7e20178ad96c8e8f8ed8bf0a671154ba5ed3d",
+  "version": "1.1.0"
+}

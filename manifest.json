@@ -1,12 +1,12 @@
 {
   "allowlist_sha256": "9e578a58b022f9d33c1d64dbb1dfdedde852c8a64994ed017ec999dd57b3bdcb",
-  "bundle_sha256": "9b45de091839d5c813589aaba3567473fbc07c486580f15e4066738a7c7bb636",
+  "bundle_sha256": "d1136ebbd3d873ebca87fa1f2dba35f04467ebde070df298f2a41149f9b52905",
   "channel": "stable",
-  "commit": "c93cd5128ccda0cae01e2c949d4dc8aae8665a86",
-  "created_at": "2026-12-06T18:07:50Z",
-  "image_tag": "1.1.5",
+  "commit": "f6157da87703e81b4463fdd072ec5940b6d3d1f3",
+  "created_at": "2026-12-06T18:18:59Z",
+  "image_tag": "1.1.6",
   "min_agent": "1.0.0",
   "schema": 1,
-  "tarball_sha256": "5f0b793594d8cbf961796dabc298c91c3809e1c51e4b4a9300ca182df5caa69b",
-  "version": "1.1.5"
+  "tarball_sha256": "f1f7b92b054b9532de61612071e9dc588587a95560e19941af1b94e0caeda140",
+  "version": "1.1.6"
 }
